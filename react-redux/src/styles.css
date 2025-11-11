@@ -1,0 +1,142 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global Theme Styles */
+.app.light {
+  background: linear-gradient(to bottom right, #fefefe, #dfe6e9);
+  color: #2d3436;
+}
+
+.app.dark {
+  background: linear-gradient(to bottom right, #2c3e50, #000000);
+  color: #ecf0f1;
+}
+
+body, html {
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+/* Main Container */
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(6px);
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(to right, #00b894, #00cec9);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 0.6rem 1.4rem;
+  margin: 0.4rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(to right, #0984e3, #6c5ce7);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button:disabled {
+  background: #b2bec3;
+  cursor: not-allowed;
+}
+
+/* Input Field */
+input[type="number"] {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  margin-right: 0.5rem;
+  width: 100px;
+  transition: border 0.3s ease;
+}
+
+input[type="number"]:focus {
+  border-color: #0984e3;
+}
+
+/* Form */
+form {
+  margin-top: 1.5rem;
+}
+
+/* History List */
+h3 {
+  margin-top: 2rem;
+  font-size: 1.2rem;
+  text-decoration: underline;
+}
+
+ul {
+  list-style: none;
+  max-height: 150px;
+  overflow-y: auto;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.05);
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.1);
+}
+
+li {
+  margin: 0.3rem 0;
+  font-weight: 500;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.95rem;
+  color: inherit;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: auto;
+  backdrop-filter: blur(4px);
+}
+
+.app.light .footer {
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Scrollbar Styling */
+ul::-webkit-scrollbar {
+  width: 8px;
+}
+ul::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 8px;
+}
+ul::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+.app-title {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 1.5rem;
+  letter-spacing: 3px;
+  color: inherit;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+  user-select: none;
+}
